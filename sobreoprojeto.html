@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoPonto - Por que foi criado</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&amp;family=Playfair+Display:wght@700&amp;family=Poppins:wght@400;700&amp;family=Raleway:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#3f8f14",
+            "background-light": "#f7f8f6",
+            "background-dark": "#172111",
+          },
+          fontFamily: {
+            "display": ["Manrope"],
+            "playfair": ["Playfair Display", "serif"],
+            "poppins": ["Poppins", "sans-serif"],
+            "raleway": ["Raleway", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      background-color: #E8E3D1; /* Medium Beige */
+    }
+    .text-moss-green {
+      color: #3A6B35; /* Moss Green */
+    }
+    .bg-moss-green {
+      background-color: #3A6B35; /* Moss Green */
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-poppins">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center bg-[#E8E3D1] p-4 overflow-hidden">
+<!-- Background Icons -->
+<div class="absolute inset-0 z-0">
+<span class="material-symbols-outlined absolute top-[10%] left-[5%] text-8xl text-moss-green opacity-15 -rotate-12" data-icon="spa">spa</span>
+<span class="material-symbols-outlined absolute bottom-[15%] right-[8%] text-9xl text-moss-green opacity-15 rotate-12" data-icon="recycling">recycling</span>
+<span class="material-symbols-outlined absolute top-[20%] right-[15%] text-7xl text-moss-green opacity-15" data-icon="psychology">psychology</span>
+<span class="material-symbols-outlined absolute bottom-[25%] left-[10%] text-6xl text-moss-green opacity-15" data-icon="eco">eco</span>
+</div>
+<!-- Main Content -->
+<main class="relative z-10 flex w-full max-w-3xl flex-col items-center justify-center text-center">
+<h1 class="font-playfair text-moss-green text-4xl font-bold leading-tight tracking-tight md:text-5xl">Por que o EcoPonto foi criado</h1>
+<div class="h-8"></div>
+<p class="text-moss-green max-w-2xl text-base font-normal leading-relaxed text-justify md:text-lg">
+        O EcoPonto foi criado por estudantes da ECIT Mamanguape com o objetivo de promover a conscientização e a coleta sustentável tanto no ambiente escolar quanto no dia a dia. Para isso, foram desenvolvidas lixeiras especiais, que ajudam a garantir o descarte correto e incentivam a educação ambiental e o aprendizado sobre práticas sustentáveis.
+      </p>
+<div class="h-10"></div>
+<div class="flex justify-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-moss-green text-[#E8E3D1] text-base font-bold leading-normal tracking-[0.015em] transition-transform duration-200 hover:scale-105">
+<span class="truncate">Conheça os Criadores</span>
+</button>
+</div>
+</main>
+</div>
+</body></html>
